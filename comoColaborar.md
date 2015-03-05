@@ -44,7 +44,7 @@ Por el momento no conocemos una aplicación que genere _track_ en formato GPX, y
 
 La mayoría de teléfonos tipo SmartPhone tiene Android como sistema operativo, por lo tanto esta sección es para ti.
 
-1. Busca la aplicación "Play Store" en tu dispositivo móvil.
+1) Busca la aplicación "Play Store" en tu dispositivo móvil.
 
 ![Screenshot_2015-02-21-08-53-23.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/792170643-Screenshot_2015-02-21-08-53-23.png)
 
@@ -52,11 +52,11 @@ Para acceder a Play Store y descargar la aplicación necesitas tener acceso a In
 
 Es necesario que tengas permisos para instalar aplicaciones. Recuerda que esta aplicación es gratuita y no te genera ningún costo.
 
-2. Una vez dentro de la aplicación le das la opción buscar, haciendo clic sobre la lupa superior.
+2) Una vez dentro de la aplicación le das la opción buscar, haciendo clic sobre la lupa superior.
 
 ![Screenshot_2015-02-21-08-53-41.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1558415291-Screenshot_2015-02-21-08-53-41.png)
 
-3. En este momento podrás escribir el nombre de la aplicación que quieres descargar. La aplicación que usamos para recoger la información de las rutas se llama:
+3) En este momento podrás escribir el nombre de la aplicación que quieres descargar. La aplicación que usamos para recoger la información de las rutas se llama:
 
     Open GPS Tracker
 
@@ -64,19 +64,19 @@ A medida que vas escribiendo, te va aparecer un listado de aplicaciones con nomb
 
 ![Screenshot_2015-02-21-08-54-03.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/3814157447-Screenshot_2015-02-21-08-54-03.png)
 
-4. Ya en este momento puedes ver una lista de aplicaciones con sus respectivos iconos. Si escribiste correctamente, la aplicación que vas a instalar aparecerá en primer lugar. Entonces ahí haces clic sobre la aplicación.
+4) Ya en este momento puedes ver una lista de aplicaciones con sus respectivos iconos. Si escribiste correctamente, la aplicación que vas a instalar aparecerá en primer lugar. Entonces ahí haces clic sobre la aplicación.
 
 ![Screenshot_2015-02-21-11-35-24.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/137145497-Screenshot_2015-02-21-11-35-24.png)
 
-5. En la pantalla de presentación de la aplicación oprimes el botón instalar.
+5) En la pantalla de presentación de la aplicación oprimes el botón instalar.
 
 ![Screenshot_2015-02-21-11-35-38.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1068850836-Screenshot_2015-02-21-11-35-38.png)
 
-6. Cuando procedes con la descarga necesitas autorizar la aplicación para que use el GPS y otros elementos de tu teléfono. Ahí solo necesitas hacer clic en aceptar.
+6) Cuando procedes con la descarga necesitas autorizar la aplicación para que use el GPS y otros elementos de tu teléfono. Ahí solo necesitas hacer clic en aceptar.
 
 ![Screenshot_2015-02-21-11-35-56.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/667677137-Screenshot_2015-02-21-11-35-56.png)
 
-7. Una vez la aplicación está instalada la puedes abrir. Para esto lo puedes hacer desde la página en Play Store, o la buscas en tu lista de aplicaciones.
+7) Una vez la aplicación está instalada la puedes abrir. Para esto lo puedes hacer desde la página en Play Store, o la buscas en tu lista de aplicaciones.
 
 ![Screenshot_2015-02-21-08-54-35.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/2978235210-Screenshot_2015-02-21-08-54-35.png)
 
@@ -84,13 +84,13 @@ Recuerda cómo es el icono de la aplicación, ya que necesitas abrirla para pode
 
 ![Screenshot_2015-02-21-12-30-47.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1389398074-Screenshot_2015-02-21-12-30-47.png)
 
-8. Cuando abres la aplicación, verás un mapa.
+8) Cuando abres la aplicación, verás un mapa.
 
 ![Screenshot_2015-02-21-12-10-56.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1651582213-Screenshot_2015-02-21-12-10-56.png)
 
 Muy probablemente el mapa será de una ciudad europea. Esto ocurre ya que el programa no te ha ubicado, y la primera vez que se ejecuta te trae la ubicación por defecto..
 
-9. En este momento necesitas activar el sistema GPS de tu teléfono para así detectar tu posición. Te recomendamos activar el sistema GPS al aire libre, o cerca de una ventana, así podrá obtener más rápidamente los datos de los satélites.
+9) En este momento necesitas activar el sistema GPS de tu teléfono para así detectar tu posición. Te recomendamos activar el sistema GPS al aire libre, o cerca de una ventana, así podrá obtener más rápidamente los datos de los satélites.
 
 ![Screenshot_2015-02-21-08-55-51.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1034900513-Screenshot_2015-02-21-08-55-51.png)
 
@@ -98,29 +98,29 @@ Recuerda que el sistema GPS no genera costos sobre tu plan de datos, ya que es u
 
 ## Recolección de datos para una ruta ##
 
-1. Después de seguir los pasos de instalación tienes todo para poder comenzar a recolectar los datos de una ruta. Entonces, una vez dentro de la aplicación, comienza a guardar la ruta oprimiendo el botón físico de la izquierda. Esto abrirá un menú en la parte baja de la aplicación y escoges la opción "Tracking".
+1) Después de seguir los pasos de instalación tienes todo para poder comenzar a recolectar los datos de una ruta. Entonces, una vez dentro de la aplicación, comienza a guardar la ruta oprimiendo el botón físico de la izquierda. Esto abrirá un menú en la parte baja de la aplicación y escoges la opción "Tracking".
 
 ![Screenshot_2015-02-21-12-19-48.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1233067607-Screenshot_2015-02-21-12-19-48.png)
 
 En algunos teléfonos es necesario oprimir ese botón durante un largo tiempo (un segundo) para que aparezca el menú.
 
-2. En el menú "Tracking control" escoges la opción "Iniciar tracking".
+2) En el menú "Tracking control" escoges la opción "Iniciar tracking".
 
 ![Screenshot_2015-02-21-12-14-25.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1738339146-Screenshot_2015-02-21-12-14-25.png)
 
-3. En el siguiente menú, en "Nombrar track" te pide un nombre para el camino que vas a tomar.
+3) En el siguiente menú, en "Nombrar track" te pide un nombre para el camino que vas a tomar.
 
 ![Screenshot_2015-02-21-12-14-33.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1253834627-Screenshot_2015-02-21-12-14-33.png)
 
-4. Si quieres ponle el nombre de la ruta que vas a tomar, o cualquier otro nombre que te acuerdes. Por ejemplo, si vas a tomar la ruta 341, dale ese nombre.
+4) Si quieres ponle el nombre de la ruta que vas a tomar, o cualquier otro nombre que te acuerdes. Por ejemplo, si vas a tomar la ruta 341, dale ese nombre.
 
 ![Screenshot_2015-02-21-12-15-20.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/2682928048-Screenshot_2015-02-21-12-15-20.png)
 
-5. Después de darle el nombre al trayecto, vuelves a la pantalla inicial. Si el GPS ya te ubicó, verás unos puntos rojos y verdes en tu posición actual.
+5) Después de darle el nombre al trayecto, vuelves a la pantalla inicial. Si el GPS ya te ubicó, verás unos puntos rojos y verdes en tu posición actual.
 
 ![Screenshot_2015-02-21-12-19-48.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/3189964817-Screenshot_2015-02-21-12-19-48.png)
 
-6. Ahora puedes desplazarte en el bus y verás cómo se va construyendo el trayecto. No necesitas interactuar con la aplicación mientras estés recolectando los datos del trayecto que hace un bus. La aplicación se puede cambiar, se pueden recibir llamadas, utilizar el teléfono normalmente. La aplicación se ejecutará en segundo plano e irá recolectando la información.
+6) Ahora puedes desplazarte en el bus y verás cómo se va construyendo el trayecto. No necesitas interactuar con la aplicación mientras estés recolectando los datos del trayecto que hace un bus. La aplicación se puede cambiar, se pueden recibir llamadas, utilizar el teléfono normalmente. La aplicación se ejecutará en segundo plano e irá recolectando la información.
 
 ![Screenshot_2015-02-21 09.54.19.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1698515217-Screenshot_2015-02-21%2009.54.19.png)
 
@@ -128,28 +128,28 @@ El trayecto tendrá colores entre rojo y verde, que representan la velocidad de 
 
 Si no ves las calles al fondo, sino una cuadrícula gris, no importa. Lo que es importante es que veas la línea del trayecto que vas haciendo. Esta línea representa la captura de datos del GPS.
 
-7. Cuando hayas terminado la ruta, ahora detienes la captura de datos oprimiendo el botón físico izquierdo, y haces clic sobre Tracking.
+7) Cuando hayas terminado la ruta, ahora detienes la captura de datos oprimiendo el botón físico izquierdo, y haces clic sobre Tracking.
 
 ![Screenshot_2015-02-21-12-19-48.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/3479237786-Screenshot_2015-02-21-12-19-48.png)
 
-8. En ese menú de Tracking Control, debes ver las opciones "Pausar tracking" y "Parar tracking". Haces clic sobre "Parar tracking" lo cual detendrá la captura de datos.
+8) En ese menú de Tracking Control, debes ver las opciones "Pausar tracking" y "Parar tracking". Haces clic sobre "Parar tracking" lo cual detendrá la captura de datos.
 
 ![Screenshot_2015-02-21-12-19-08.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1250432439-Screenshot_2015-02-21-12-19-08.png)
 
-9. Felicitaciones, en este momento has realizado una captura de datos, y ahora solo debes enviarnos los datos. Para eso vuelves hacer click sobre el botón físico izquierdo y oprimes "Compartir track"
+9) Felicitaciones, en este momento has realizado una captura de datos, y ahora solo debes enviarnos los datos. Para eso vuelves hacer click sobre el botón físico izquierdo y oprimes "Compartir track"
 
 ![Screenshot_2015-02-21-12-19-48.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/401737137-Screenshot_2015-02-21-12-19-48.png)
 
-10. Después de oprimir "Share track" te abrirá un menú donde indicas el formato y cómo quieres compartir tu ruta. La primera vez que lo uses aparecerá la opción KMZ como formato, la cual debes cambiar.
+10) Después de oprimir "Share track" te abrirá un menú donde indicas el formato y cómo quieres compartir tu ruta. La primera vez que lo uses aparecerá la opción KMZ como formato, la cual debes cambiar.
 
 ![Screenshot_2015-02-21-12-20-58.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1412371016-Screenshot_2015-02-21-12-20-58.png)
 
 
-11. Escoge el formato GPX.
+11) Escoge el formato GPX.
 
 ![Screenshot_2015-02-21-09-00-32.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/3641585506-Screenshot_2015-02-21-09-00-32.png)
 
-12. Así deben ser las propiedades para compartir tu trayecto.
+12) Así deben ser las propiedades para compartir tu trayecto.
 
 ![Screenshot_2015-02-21-09-00-24.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/2632930129-Screenshot_2015-02-21-09-00-24.png)
 
@@ -157,7 +157,7 @@ El nombre al final es el nombre que le diste a la ruta.
 
 Al final haces click sobre OK.
 
-13. El celular te mostrará varias opciones de cómo enviar por correo el archivo de rutas. Escoge la aplicación que tengas configurada, y lo envías a:
+13) El celular te mostrará varias opciones de cómo enviar por correo el archivo de rutas. Escoge la aplicación que tengas configurada, y lo envías a:
 
     bogomap@gmail.com
 

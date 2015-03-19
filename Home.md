@@ -7,3 +7,14 @@ Esta iniciativa busca ofrecer a los ciudadanos la información necesaria para po
 La iniciativa busca crear una comunidad de interesados en el mapa, de manera que la comunidad misma retroalimente el mapa enviando sus correcciones o novedades, y a cambio ellos reciban una gratificación, al mismo tiempo que se va construyendo un mejor mapa.
 
 Si quieres colaborar, puedes ir a la sección [cómo colaborar](comoColaborar).
+
+## Colaboradores
+
+Estos son los nombres de los colaboradores del proyecto. Has parte de esta lista!
+
+* Andres G. (@AngocA)
+* Carlos P.
+* Alicia G.
+* Liliana O.
+* Rosa C.
+* Rafael G.

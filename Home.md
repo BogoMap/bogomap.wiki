@@ -16,5 +16,6 @@ Estos son los nombres de los colaboradores del proyecto. Has parte de esta lista
 * Carlos P.
 * Alicia G.
 * Liliana O.
+* Alejandra O.
 * Rosa C.
 * Rafael G.

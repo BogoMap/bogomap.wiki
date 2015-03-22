@@ -10,6 +10,7 @@ Esta es la lista de consejos que aparecen en los mapas:
 
 * Cuando tienes un morral en tu espalda, lo descuidas y podrás ser víctima de un robo. Ponlo en tu parte delantera en tu pecho, o en los pies.
 
+* Cuando estés llegando a tu destino, avisa al conductor con anticipación para que pueda ahorillarse. Si lo haces a último momento, el bus tendrá que hacer un giro peligroso o simplemente te dejará en la siguiente parada.
 * Los buses llenos son los preferidos por los morbosos. Evita los tumultos yendo hacia la parte de atrás de los buses, o al centro en los artículados.
 
 * Si has estado todo el día en la oficina sentado en tu escritorio, aprovecha el bus para estar de pie. Ofrece la silla a alguien que realmente si lo necesite.

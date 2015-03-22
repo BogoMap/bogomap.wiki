@@ -1,0 +1,15 @@
+Esta es la lista de consejos que aparecen en los mapas:
+
+* Cuando abordes los buses, ten siempre lista tu tarjeta de acceso. Esto agilizará el abordaje en el bus, y hará más eficiente el trayecto.
+
+* Recuerda que puedes tomar varios buses para llegar a tu destino, y el trasbordo es muy económico. Usa este mapa para escoger el trayecto que vas a hacer.
+
+* Cuando estés en un bus lleno, procura desplazarte lejos de las puertas. Esto ayudará a un abordaje más rápido y que más personas puedan tomar el trayecto.
+
+* Los morrales crean un gran volumen detrás de ti impidiendo la circulación de personas. Ponlo en tu parte delantera, ya sea en el pecho, o en los pies para no incomodar a otros.
+
+* Cuando tienes un morral en tu espalda, lo descuidas y podrás ser víctima de un robo. Ponlo en tu parte delantera en tu pecho, o en los pies.
+
+* Los buses llenos son los preferidos por los morbosos. Evita los tumultos yendo hacia la parte de atrás de los buses, o al centro en los artículados.
+
+* Si has estado todo el día en la oficina sentado en tu escritorio, aprovecha el bus para estar de pie. Ofrece la silla a alguien que realmente si lo necesite.

@@ -16,3 +16,7 @@ Esta es la lista de consejos que aparecen en los mapas:
 * Si has estado todo el día en la oficina sentado en tu escritorio, aprovecha el bus para estar de pie. Ofrece la silla a alguien que realmente si lo necesite.
 
 * Cuando vayas a bajarte, al oprimir el botón asegurate que suene. Visualmente confirma que el conductor haya sido notificado, y así evitas que pasarte de tu paradero.
+
+* Cuando pases la tarjeta en frente del lector no empujes la barra del torniquete. Si lo haces, retrocede un poco para que se libere la barra.
+
+* El lugar para parar el bus se identifica por una línea amarilla sobre el borde de la calle y el andén.

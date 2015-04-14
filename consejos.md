@@ -19,4 +19,6 @@ Esta es la lista de consejos que aparecen en los mapas:
 
 * Cuando pases la tarjeta en frente del lector no empujes la barra del torniquete. Si lo haces, retrocede un poco para que se libere la barra.
 
-* El lugar para parar el bus se identifica por una línea amarilla sobre el borde de la calle y el andén. La valla informativa con la lista de rutas algunas veces se encuentra algunos metros antes de la línea. Asegurate de parar el bus donde debe ser.
+* El lugar para parar el bus se identifica por una línea amarilla sobre el borde de la calle y el andén. La valla informativa con la lista de rutas algunas veces se encuentra algunos metros antes de la línea. Asegúrate de parar el bus donde debe ser.
+
+* Siempre asegúrate de tener saldo en tu tarjeta antes de abordar el bus.

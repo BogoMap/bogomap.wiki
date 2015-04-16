@@ -22,3 +22,5 @@ Esta es la lista de consejos que aparecen en los mapas:
 * El lugar para parar el bus se identifica por una línea amarilla sobre el borde de la calle y el andén. La valla informativa con la lista de rutas algunas veces se encuentra algunos metros antes de la línea. Asegúrate de parar el bus donde debe ser.
 
 * Siempre asegúrate de tener saldo en tu tarjeta antes de abordar el bus.
+
+* Si tienes una tarjeta verde personalizada con tu nombre, puedes abordar al bus sin tener el valor total del tiquete. El sistema te prestará dinero por un pasaje que lo pagarás en tu siguiente recarga.

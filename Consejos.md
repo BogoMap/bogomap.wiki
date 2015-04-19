@@ -2,7 +2,7 @@ Esta es la lista de consejos que aparecen en los mapas:
 
 * Cuando abordes los buses, ten siempre lista tu tarjeta de acceso. Esto agilizará el abordaje en el bus, y hará más eficiente el trayecto.
 
-* Recuerda que puedes tomar varios buses para llegar a tu destino, y el trasbordo es muy económico. Usa este mapa para escoger el trayecto que vas a hacer.
+* Recuerda que puedes tomar varios buses para llegar a tu destino, y el transbordo es muy económico. Usa este mapa para escoger el trayecto que vas a hacer.
 
 * Cuando estés en un bus lleno, procura desplazarte lejos de las puertas de acceso. Esto ayudará a un abordaje más rápido y que más personas puedan tomar el trayecto.
 

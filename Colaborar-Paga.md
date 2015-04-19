@@ -1,0 +1,86 @@
+Como podrás saber, el mapa es una iniciativa privada e independiente, que ha tomado los datos que se encuentran en las calles y los ha puesto a disposición de todos de manera gratuita. Por otro lado, el sistema de transporte de Bogotá, es un ente viviente que va evolucionando de diversas maneras. Con estos dos motivos, la información que se muestra en el mapa puede estar desactualizada, y o simplemente falta información.
+
+Debido a que los usuarios del sistema de transporte están yendo a los paraderos y abordando los diferentes buses, son ellos los que ven los cambios y viven su evolución. Un usuario del sistema, una persona como tu, podrá identificar fácilmente la información del mapa no concuerda, y cuando nos reportas esa diferencia te haremos una retribución. Lo mejor de todo es que puedes reportar esto por medio de tu teléfono móvil enviando la información por Internet.
+
+A continuación una lista de tipos de datos que podrás reportarnos:
+
+* Paradero faltante
+* Nombre de paradero incorrecto
+* Número de paradero incorrecto
+* Posición de paradero incorrecto
+* Ruta faltante
+* Destino de ruta incorrecto
+* Código de ruta incorrecto
+* Trayecto de ruta incorrecto
+
+Es importante que nos reportes los datos faltantes y su ubicación. Cuando tomes fotos, activa la posición GPS para ayudar a ubicar las imágenes sobre el mapa. Para trayectos, usa una aplicación que genere archivos GPX.
+
+Los datos que nos interesa actualmente son de una zona de la ciudad:
+
+* De la Calle 1 hacia el norte.
+* De la Calle 100 hacia el sur.
+* De la Carrera 30 hacia los cerros.
+
+# Tipos de datos
+
+A continuación los elementos requeridos para reportar los datos anteriores.
+
+## Paradero faltante
+
+Es cuando el símbolo de paradero no está sobre el mapa. Debido a que los paraderos de Bogotá no son todos estándares, tendrás que tomar fotos de la zona para que podamos identificar el paradero.
+
+Hay tres elementos que identifican el paradero:
+
+* La línea amarilla sobre el sardinel (borde del andén).
+* La tabla de rutas, que es un poste pequeño con un cuadro azul de un bus, con un número en la parte superior sobre fondo amarillo.
+* El cobertizo metálico.
+
+Lo más importante aquí es tomar una foto de cada lado de la tabla de rutas, al igual que fotos alrededor, esto nos dará una idea del contexto del paradero, sobretodo para que sepamos dónde es su ubicación.
+Si no hay tabla de rutas, toma fotos del sardinel (borde del paradero) desde lejos, para que sepamos dónde queda ubicado el paradero.
+Hay varios cobertizos metálicos en Bogotá, que no son usados por el sistema de transporte, por lo que no se considera como información faltante, y por este mismo motivo no nos los reportes.
+
+La información tendrá mayor precisión si la acompañas de una traza GPX.
+
+## Nombre de paradero incorrecto
+
+El nombre del paradero no es correcto. Toma una foto a la tabla de rutas, en donde se vea claro el número de paradero y la tabla de rutas.
+Adicionalmente reporta la dirección aproximada del paradero.
+
+## Número de paradero incorrecto
+
+Los tres primeros dígitos del número de paradero que aparecede sobre el mapa no son correctos. Necesitas tomar una foto a la tabla de rutas, en donde se pueda ver el número de paradero, el nombre del paradero y la lista de rutas. Con esta información podemos cambiar el número del paradero.
+
+## Posición de paradero incorrecto
+
+La posición del símbolo del paradero no es la correcta sobre el mapa. Aquí es necesario que tomes fotos de la zona para nosotros poder identificar la posición correcta. Si la acompañas de una traza GPX será aun mejor.
+
+## Ruta faltante
+
+Sabemos que no todas las rutas están en el mapa, y aquí es donde más necesitamos tu ayuda. Si ves que el mapa no tiene una ruta que realizas entonces podrás registrar su trayecto por medio de un "GPS Tracker" y nos envías el archivo GPX que se genera.
+
+El trayecto que realices debe ser al menos sobre nuestra zona de interés (entre la calle 1 y 100, de la carrera 30 a los cerros). Esto quiere decir, que el trayecto que hagas tiene que ser de una ruta que entre a esa zona, haga todo el reccorido y vuelva a salir de la zona. Lo mejor es que hagas el trayecto completo desde el paradero, y vuelva al punto de inicio.
+
+## Destino de ruta incorrecto
+
+Los destinos de las rutas pueden ser incorrectos. Para reportar esto, solo toma una foto del tablero del bus en donde se vea el número de ruta y el destino. Lo que se necesita es una aclaración gráfica de los destinos.
+
+## Código de ruta incorrecto
+
+El trayecto de la ruta que está sobre el mapa es correcto, pero el código es otro. Para esto es necesario que hagas el trayecto de nuevo registrándolo por medio de tu celular, y nos envías el archivo GPX con el código de la ruta correcto.
+
+## Trayecto de ruta incorrecto
+
+Si alguna parte del trayecto de la ruta es incorrecto, nos lo puedes reportar registrando en un archivo GPX y nos lo envías.
+
+Algunos detalles de las rutas son omitidas sobre el mapa para así reducir su complejidad. El mapa puede mostrar cruces hacia la izquierda, o cosas similares, pero esto se hace para reducir la cantidad de líneas que no son importantes en el trayecto de las rutas.
+
+# Cómo reportar
+
+Hay cuatro pasos necesarios para poder reportar los problemas encontrados:
+
+* Identificar información faltante o erronea en el mapa. Esto se logra al usar el mapa y comparar la información del mapa con la que ves en la calle.
+* Recopilar la información según se explicó anteriormente, ya sea por medio de fotos o por medio de trazas GPX de un trayecto.
+* Crear un tiquete en la zona "issues" de esta página y describir el error que encontraste.
+* Enviar las fotos y/o archivos a contacto@bogomap.co en donde describes el error, y asocias el número de tiquete en el mensaje.
+
+Solo se hará la retribución económica a la primera persona que reporte el mismo error. Por eso es importante que crees el tiquete aquí.

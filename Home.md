@@ -6,7 +6,7 @@ Esta iniciativa busca ofrecer a los ciudadanos la información necesaria para po
 
 La iniciativa busca crear una comunidad de interesados en el mapa, de manera que la comunidad misma retroalimente el mapa enviando sus correcciones o novedades, y a cambio ellos reciban una gratificación, al mismo tiempo que se va construyendo un mejor mapa.
 
-Si quieres colaborar, puedes ir a la sección [cómo colaborar](comoColaborar).
+Si quieres colaborar, puedes ir a la sección [cómo colaborar](Cómo-colaborar).
 
 ## Colaboradores
 

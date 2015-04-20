@@ -60,6 +60,8 @@ Sabemos que no todas las rutas están en el mapa, y aquí es donde más necesita
 
 El trayecto que realices debe ser al menos sobre nuestra zona de interés (entre la calle 1 y 100, de la carrera 30 a los cerros). Esto quiere decir, que el trayecto que hagas tiene que ser de una ruta que entre a esa zona, haga todo el reccorido y vuelva a salir de la zona. Lo mejor es que hagas el trayecto completo desde el paradero, y vuelva al punto de inicio.
 
+Te damos una pista, si quieres saber cuáles rutas ya están, visita esta página https://github.com/BogoMap/bogomap/blob/master/rutas.md
+
 ## Destino de ruta incorrecto
 
 Los destinos de las rutas pueden ser incorrectos. Para reportar esto, solo toma una foto del tablero del bus en donde se vea el número de ruta y el destino. Lo que se necesita es una aclaración gráfica de los destinos.
@@ -73,6 +75,8 @@ El trayecto de la ruta que está sobre el mapa es correcto, pero el código es o
 Si alguna parte del trayecto de la ruta es incorrecto, nos lo puedes reportar registrando en un archivo GPX y nos lo envías.
 
 Algunos detalles de las rutas son omitidas sobre el mapa para así reducir su complejidad. El mapa puede mostrar cruces hacia la izquierda, o cosas similares, pero esto se hace para reducir la cantidad de líneas que no son importantes en el trayecto de las rutas.
+
+Te damos una pista, si quieres los trayectos de las rutas que ya están, visita esta página https://github.com/BogoMap/bogomap/blob/master/rutas.md
 
 # Cómo reportar
 

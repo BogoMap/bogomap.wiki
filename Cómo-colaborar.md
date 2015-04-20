@@ -8,6 +8,8 @@ Los datos que se necesitan son:
 
 Para las rutas necesitas instalar la aplicación "Open GPS traker" y hacer el recorrido completo o al menos parte de una ruta específica.
 
+La lista de rutas terminada esta en esta [sección](https://github.com/BogoMap/bogomap/blob/master/rutas.md). Con base en esa información podrás saber qué información puedes recolectar.
+
 ## Paraderos ##
 
 Para los paraderos puedes tomar una foto cuando estés esperando el bus, y lo puedes hacer desde la aplicación "Open GPS tracker" o directamente con la cámara activando la opción de "Etiqueta GPS"("GPS tag").

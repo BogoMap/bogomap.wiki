@@ -25,3 +25,5 @@ Esta es la lista de consejos que aparecen en los mapas:
 * Siempre asegúrate de tener saldo en tu tarjeta antes de abordar el bus.
 
 * Si tienes una tarjeta verde personalizada con tu nombre, puedes abordar al bus sin tener el valor total del tiquete. El sistema te prestará dinero por un pasaje que lo pagarás en tu siguiente recarga.
+
+* Cuando estas sentado al lado del corredor y el pasajero junto a ti al lado de la ventana se va a bajar, levántate completamente para dejarlo salir y así facilitar el desplazamiento.

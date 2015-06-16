@@ -13,7 +13,7 @@ A continuación una lista de tipos de datos que podrás reportarnos:
 * Código de ruta incorrecto
 * Trayecto de ruta incorrecto
 
-Es importante que nos reportes los datos faltantes y su ubicación. Cuando tomes fotos, activa la posición GPS para ayudar a ubicar las imágenes sobre el mapa. Para trayectos, usa una aplicación que genere archivos GPX.
+Es importante que nos reportes los datos faltantes y su ubicación. Cuando tomes fotos, activa la posición GPS para ayudar a ubicar las imágenes sobre el mapa. Para trayectos, usa una aplicación que [genere archivos GPX](https://github.com/BogoMap/bogomap/wiki/C%C3%B3mo-colaborar).
 
 Los datos que nos interesan actualmente son de la zona de la ciudad que comprende:
 
@@ -40,7 +40,7 @@ Si no hay tabla de rutas, toma fotos del sardinel (borde del paradero) desde lej
 
 Hay varios cobertizos metálicos en Bogotá, que no son usados por el sistema de transporte, por lo que no se considera como información faltante, y por este mismo motivo no nos los reportes.
 
-La información tendrá mayor precisión y la valoraremos más si la acompañas de una traza GPX, o si tu foto incluye las coordenadas GPS.
+La información tendrá mayor precisión y la valoraremos más si la acompañas de una [traza GPX](https://github.com/BogoMap/bogomap/wiki/C%C3%B3mo-colaborar), o si tu foto incluye las coordenadas GPS.
 
 ## Nombre de paradero incorrecto
 
@@ -57,11 +57,11 @@ Además, puedes incluir la dirección aproximada del paradero, y valoraremos aú
 
 ## Posición de paradero incorrecto
 
-**La posición del símbolo del paradero no es la correcta sobre el mapa.** Aquí es necesario que tomes fotos de la zona para nosotros poder identificar la posición correcta. Si la acompañas de una traza GPX será aun mejor.
+**La posición del símbolo del paradero no es la correcta sobre el mapa.** Aquí es necesario que tomes fotos de la zona para nosotros poder identificar la posición correcta. Si la acompañas de una [traza GPX](https://github.com/BogoMap/bogomap/wiki/C%C3%B3mo-colaborar) será aun mejor.
 
 ## Ruta faltante
 
-**Una ruta existente no está presente en el mapa.** Sabemos que no todas las rutas están en el mapa, y aquí es donde más necesitamos tu ayuda. Si ves que el mapa no tiene una ruta que realizas entonces podrás registrar su trayecto por medio de un "GPS Tracker" y nos envías el archivo GPX que se genera.
+**Una ruta existente no está presente en el mapa.** Sabemos que no todas las rutas están en el mapa, y aquí es donde más necesitamos tu ayuda. Si ves que el mapa no tiene una ruta que realizas entonces podrás registrar su trayecto por medio de [un "GPS Tracker" y nos envías el archivo GPX](https://github.com/BogoMap/bogomap/wiki/C%C3%B3mo-colaborar) que se genera.
 
 El trayecto que realices debe ser al menos sobre nuestra zona de interés (entre la calle 1 y 100, de la carrera 30 a los cerros). Esto quiere decir, que el trayecto que hagas tiene que ser de una ruta que entre a esa zona, haga su reccorido y vuelva a salir de la zona. Lo mejor es que hagas el trayecto completo desde el paradero, y vuelva al punto de inicio.
 
@@ -73,11 +73,11 @@ Te damos una pista, si quieres saber cuáles rutas ya están, visita esta págin
 
 ## Código de ruta incorrecto
 
-**El trayecto de la ruta que está sobre el mapa es correcto, pero el código es otro.** Para esto es necesario que hagas el trayecto de nuevo registrándolo por medio de tu celular, y nos envías el archivo GPX con el código de la ruta correcto.
+**El trayecto de la ruta que está sobre el mapa es correcto, pero el código es otro.** Para esto es necesario que hagas el trayecto de nuevo registrándolo por medio de tu celular, y nos [envías el archivo GPX](https://github.com/BogoMap/bogomap/wiki/C%C3%B3mo-colaborar) con el código de la ruta correcto.
 
 ## Trayecto de ruta incorrecto
 
-Si alguna parte del trayecto de la ruta es incorrecto, nos lo puedes reportar registrando en un archivo GPX y nos lo envías.
+Si alguna parte del trayecto de la ruta es incorrecto, nos lo puedes reportar [registrando en un archivo GPX](https://github.com/BogoMap/bogomap/wiki/C%C3%B3mo-colaborar) y nos lo envías.
 
 Algunos detalles de las rutas son omitidas sobre el mapa para así reducir su complejidad. El mapa puede mostrar cruces hacia la izquierda, o cosas similares, pero esto se hace para reducir la cantidad de líneas que no son importantes en el trayecto de las rutas.
 
@@ -88,7 +88,7 @@ Te damos una pista, si quieres los trayectos de las rutas que ya están, visita 
 Hay cuatro pasos necesarios para poder reportar los problemas encontrados:
 
 * Identificar información faltante o erronea en el mapa. Esto se logra al usar el mapa y comparar la información del mapa con la que ves en la calle.
-* Recopilar la información según se explicó anteriormente, ya sea por medio de fotos y/o por medio de trazas GPX de un trayecto.
+* Recopilar la información según se explicó anteriormente, ya sea por medio de fotos y/o por medio de [trazas GPX de un trayecto](https://github.com/BogoMap/bogomap/wiki/C%C3%B3mo-colaborar).
 * [Crear un tiquete en la zona "issues"](https://github.com/BogoMap/bogomap/issues/new) de esta página y describir el error que encontraste. Probablemente tienes que crear una cuenta en GitHub.
 * Enviar las fotos y/o archivos a contacto@bogomap.co en donde describes el error, y asocias el número de tiquete en el mensaje.
 

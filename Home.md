@@ -19,3 +19,4 @@ Estos son los nombres de los colaboradores del proyecto. Has parte de esta lista
 * Alejandra O.
 * Rosa C.
 * Rafael G.
+* Edgar A.

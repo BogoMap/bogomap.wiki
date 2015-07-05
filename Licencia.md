@@ -5,7 +5,7 @@ El mapa tiene dos tipos de licenciamiento:
 
 # Datos
 
-Los datos del mapa (cartografía) más la información de rutas y paraderos está licenciado bajo los términos de OpenStreetMap ODbL:
+Los datos del mapa (cartografía) más la información de rutas y paraderos está licenciado bajo los términos de OpenStreetMap (OSM) Open Database License (ODbL):
 
  * https://www.openstreetmap.org/copyright.
  * http://opendatacommons.org/licenses/odbl/
@@ -16,6 +16,14 @@ Para poder usar los datos del sistema de transporte junto a una cartografía de 
 
 # Presentación
 
-La presentación de los datos en el mapa consiste en: Colores, disposición de líneas, símbolos, tipos de letras, tamaños de letras, convenciones, distribución de los elementos y demás elementos visuales. Todos estos elementos de presentación son propios a este proyecto y no son libres. El mapa impreso no se puede reproducir con fines comerciales.
+La presentación de los datos en el mapa consiste en: Colores, disposición de líneas, símbolos, tipos de letras, tamaños de letras, convenciones, distribución de los elementos y demás elementos visuales. Todos estos elementos de presentación son propios a este proyecto y tienen una licencia Creative Commons Attribution + Noncommercial + ShareAlike (CC BY-NC-SA). El mapa impreso no se puede reproducir con fines comerciales.
+
+La licencia del mapa impreso CC BY-NC-SA no va en contra de la licencia de OSM:
+
+> Share-Alike
+>
+> We would like more data to be made publicly and freely available. We use the ODbL 1.0 as our distribution licence. If you improve our data and want to distribute the new data, it must be done under the same license. If you make a map, you are free to publish that under whatever license you like as long as you attribute OSM correctly.
+
+http://wiki.osmfoundation.org/wiki/FAQ#Share-Alike
 
 Si se quieren tomar los datos de rutas y paraderos que este proyecto ha recogido, dichos datos se liberaron y están disponibles en OpenStreetMap de manera que cualquier persona los pueda usar bajo las condiciones de la licencia ODbL.

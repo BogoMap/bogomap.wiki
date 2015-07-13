@@ -12,7 +12,7 @@ Si quieres colaborar, puedes ir a la sección [cómo colaborar](Cómo-colaborar)
 
 Estos son los nombres de los colaboradores del proyecto. Has parte de esta lista!
 
-* Andres G. (@AngocA)
+* Andres G. ([@AngocA](https://twitter.com/angoca))
 * Carlos P.
 * Alicia G.
 * Liliana O.

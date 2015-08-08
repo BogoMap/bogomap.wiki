@@ -161,7 +161,7 @@ Al final haces click sobre OK.
 
 13) El celular te mostrará varias opciones de cómo enviar por correo el archivo de rutas. Escoge la aplicación que tengas configurada, y lo envías a:
 
-    bogomap@gmail.com
+    contacto@bogomap.co
 
 ![Screenshot_2015-02-21-09-00-50.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1717462562-Screenshot_2015-02-21-09-00-50.png)
 

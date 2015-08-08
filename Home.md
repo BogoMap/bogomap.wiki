@@ -8,6 +8,12 @@ La iniciativa busca crear una comunidad de interesados en el mapa, de manera que
 
 Si quieres colaborar, puedes ir a la sección [cómo colaborar](Cómo-colaborar).
 
+Síguenos en las redes sociales:
+
+* [Twitter](https://twitter.com/bogomap)
+* [Facebook](https://www.facebook.com/BogoMap)
+* [Google Plus](https://plus.google.com/b/111534920819391801315/+Bogomap-gratis/about/p/pub)
+
 ## Colaboradores
 
 Estos son los nombres de los colaboradores del proyecto. Has parte de esta lista!

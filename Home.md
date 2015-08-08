@@ -12,7 +12,7 @@ Síguenos en las redes sociales:
 
 * [Twitter](https://twitter.com/bogomap)
 * [Facebook](https://www.facebook.com/BogoMap)
-* [Google Plus](https://plus.google.com/b/111534920819391801315/+Bogomap-gratis/about/p/pub)
+* [Google Plus](https://google.com/+Bogomap-gratis)
 
 ## Colaboradores
 

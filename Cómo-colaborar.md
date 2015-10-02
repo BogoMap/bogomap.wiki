@@ -31,7 +31,6 @@ Cuando envíes información de tus _tracks_ o las fotos de los paraderos, no olv
 
  * Número de la ruta.
  * Destinos de la ruta.
-
  * Código del paradero.
  * Nombre del paradero.
 

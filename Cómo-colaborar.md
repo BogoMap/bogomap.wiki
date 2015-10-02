@@ -92,7 +92,7 @@ Recuerda cómo es el icono de la aplicación, ya que necesitas abrirla para pode
 
 ![Screenshot_2015-02-21-12-10-56.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1651582213-Screenshot_2015-02-21-12-10-56.png)
 
-Muy probablemente el mapa será de una ciudad europea. Esto ocurre ya que el programa no te ha ubicado, y la primera vez que se ejecuta te trae la ubicación por defecto..
+Muy probablemente el mapa será de una ciudad europea. Esto ocurre ya que el programa no te ha ubicado, y la primera vez que se ejecuta te trae la ubicación por defecto.
 
 9) En este momento necesitas activar el sistema GPS de tu teléfono para así detectar tu posición. Te recomendamos activar el sistema GPS al aire libre, o cerca de una ventana, así podrá obtener más rápidamente los datos de los satélites.
 

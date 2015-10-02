@@ -199,7 +199,7 @@ Después aparecerá un cuadro de texto donde ingresarás el código del paradero
 
 ![Screenshot_2015-02-21-12-25-14.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/4255032869-Screenshot_2015-02-21-12-25-14.png)
 
-Finalmente, cuando haces clic en aceptar y te mostrará un símbolo sobre el mapa. Ten presente que la nota se pone en el mapa cuando la guardas, por eso intenta escribir rápidamente los datos del paraderos para que el símbolo sobre el mapa esté lo más cerca al paradero a la realidad. Si te demoras, el bus podrá haber recorrido varios metros y el paradero aparecerá movido sobre el mapa.
+Finalmente, cuando haces clic en aceptar y te mostrará un símbolo sobre el mapa. Si vas en un bus, ten presente que la nota se pone en el mapa cuando la guardas, por eso intenta escribir rápidamente los datos del paraderos para que el símbolo sobre el mapa esté lo más cerca al paradero a la realidad. Si te demoras, el bus podrá haber recorrido varios metros y el paradero aparecerá movido sobre el mapa. Si estás esperando el bus, tu posición será constante durante la toma de datos.
 
 Este es un mapa de una ruta con la información de paraderos.
 

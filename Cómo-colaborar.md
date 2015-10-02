@@ -124,7 +124,7 @@ En algunos teléfonos es necesario oprimir ese botón durante un largo tiempo (u
 
 ![Screenshot_2015-02-21-12-19-48.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/3189964817-Screenshot_2015-02-21-12-19-48.png)
 
-6) Ahora puedes desplazarte en el bus y verás cómo se va construyendo el trayecto. No necesitas interactuar con la aplicación mientras estés recolectando los datos del trayecto que hace un bus. La aplicación se puede cambiar, se pueden recibir llamadas, utilizar el teléfono normalmente. La aplicación se ejecutará en segundo plano e irá recolectando la información.
+6) Ahora puedes desplazarte en el bus y verás cómo se va construyendo el trayecto. No necesitas interactuar con la aplicación mientras estés recolectando los datos del trayecto que hace un bus. La aplicación se puede cerrar, se pueden recibir llamadas, se pueden cargar otras aplicaciones, se puede utilizar el teléfono normalmente. La aplicación se ejecutará en segundo plano e irá recolectando la información a medida que te desplaces.
 
 ![Screenshot_2015-02-21 09.54.19.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/1698515217-Screenshot_2015-02-21%2009.54.19.png)
 

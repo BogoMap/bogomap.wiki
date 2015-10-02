@@ -130,9 +130,9 @@ En algunos teléfonos es necesario oprimir ese botón durante un largo tiempo (u
 
 El trayecto tendrá colores entre rojo y verde, que representan la velocidad de desplazamiento.
 
-Si no ves las calles al fondo, sino una cuadrícula gris, no importa. Lo que es importante es que veas la línea del trayecto que vas haciendo. Esta línea representa la captura de datos del GPS.
+Si no ves las calles al fondo, sino una cuadrícula gris, no importa. Lo verdaderamente importante es que veas la línea del trayecto que vas haciendo. Esta línea representa la captura de datos del GPS.
 
-7) Cuando hayas terminado la ruta, ahora detienes la captura de datos oprimiendo el botón físico izquierdo, y haces clic sobre Tracking.
+7) Cuando hayas terminado la ruta, detienes la captura de datos oprimiendo el botón físico izquierdo, y haces clic sobre Tracking.
 
 ![Screenshot_2015-02-21-12-19-48.png](https://raw.githubusercontent.com/BogoMap/bogomap/master/doc/images/3479237786-Screenshot_2015-02-21-12-19-48.png)
 

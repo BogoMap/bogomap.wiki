@@ -8,7 +8,7 @@ Los datos que se necesitan son:
 
 Para las rutas necesitas instalar la aplicación "Open GPS traker" y hacer el recorrido completo o al menos parte de una ruta específica.
 
-La lista de rutas terminada esta en esta [sección](https://github.com/BogoMap/bogomap/blob/master/rutas.md). Con base en esa información podrás saber qué información puedes recolectar.
+La lista de rutas que ya hace parte del mapa está en esta [sección](https://github.com/BogoMap/bogomap/blob/master/rutas.md). Con base en esa información podrás saber qué información puedes recolectar.
 
 ## Paraderos ##
 

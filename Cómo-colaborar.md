@@ -30,9 +30,12 @@ junto con tus datos personales:
 Cuando envíes información de tus _tracks_ o las fotos de los paraderos, no olvides indicar la información necesaria para poder organizarla según aplique:
 
  * Número de la ruta.
- * Nombre de la ruta.
+ * Destinos de la ruta.
+
  * Código del paradero.
  * Nombre del paradero.
+
+Cuando nos envías estos datos, estás de acuerdo que esos datos se liberen bajo los términos de [ODbL](http://opendatacommons.org/licenses/odbl/). Por este motivo, los datos deben ser "tuyos".
 
 # "Open GPS tracker"
 

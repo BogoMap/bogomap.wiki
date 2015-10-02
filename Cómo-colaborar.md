@@ -18,7 +18,7 @@ Para los paraderos puedes tomar una foto cuando estés esperando el bus, y lo pu
 
 La información que recolectes será necesario enviarla al correo electrónico
 
-(contacto@bogomap.co)[mailto:contacto@bogomap.co]
+[mailto:contacto@bogomap.co](contacto@bogomap.co)
 
 junto con tus datos personales: 
 

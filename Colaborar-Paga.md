@@ -71,6 +71,8 @@ Te damos una pista, si quieres saber cuáles rutas ya están, visita esta págin
 
 **Los destinos de las rutas pueden ser incorrectos.** Para reportar esto, solo toma una foto del tablero del bus en donde se vea el número de ruta y el destino. Lo que se necesita es una aclaración gráfica de los destinos. Lo importante es que la foto tenga el tablero, puedes tomar la foto dentro o fuera del bus pero es importante que se vea la tabla completa.
 
+NOTA: Se considera correcto el nombre de destino que aparece en el tablero del bus y no el que aparece sobre la tabla de rutas en el paradero.
+
 ## Código de ruta incorrecto
 
 **El trayecto de la ruta que está sobre el mapa es correcto, pero el código es otro.** Para esto es necesario que hagas el trayecto de nuevo registrándolo por medio de tu celular, y nos [envías el archivo GPX](https://github.com/BogoMap/bogomap/wiki/C%C3%B3mo-colaborar) con el código de la ruta correcto.

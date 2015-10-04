@@ -34,6 +34,8 @@ Cuando envíes información de tus _tracks_ o las fotos de los paraderos, no olv
  * Código del paradero.
  * Nombre del paradero.
 
+También necesitamos saber la versión del BogoMap que tienes. Esta se encuentra debajo del logo en la portada, y debes incluirla en el mensaje que nos envías.
+
 Cuando nos envías estos datos, estás de acuerdo que esos datos se liberen bajo los términos de [ODbL](http://opendatacommons.org/licenses/odbl/). Por este motivo, los datos deben ser "tuyos".
 
 # "Open GPS tracker"

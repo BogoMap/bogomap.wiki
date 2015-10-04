@@ -93,10 +93,11 @@ Hay cuatro pasos necesarios para poder reportar los problemas encontrados:
 * Recopilar la información según se explicó anteriormente, ya sea por medio de fotos y/o por medio de [trazas GPX de un trayecto](https://github.com/BogoMap/bogomap/wiki/C%C3%B3mo-colaborar). Recuerda que los datos con coordenadas geográficas son los que más valoramos.
 * [Crear un tiquete en la zona "issues"](https://github.com/BogoMap/bogomap/issues/new) de esta página y describir el error que encontraste. Probablemente tienes que crear una cuenta en GitHub. La sección __issues__ está en la parte superior derecha, con un icono de signo de admiración.
 * Enviar las fotos y/o archivos a [contacto@bogomap.co](mailto:contacto@bogomap.co) en donde describes el error, y asocias el número de tiquete en el mensaje. Como parte del mensaje, recuerda incluir:
-  * Nombre completo
-  * Número de cédula
-  * Teléfono de contacto (fijo o celular)
+  * Nombre completo.
+  * Número de cédula.
+  * Teléfono de contacto (fijo o celular).
   * Correo electrónico.
+  * Versión de BogoMap que estás usando (Debajo del logo de la portada del mapa).
 
 Si varias personas reportan el mismo error, solo se hará la retribución económica a la **primera** persona que reporte el mismo error por medio de la sección __issues__. Por eso es importante que crees el tiquete aquí ya que es la única manera de hacer público quién indico un problema.
 

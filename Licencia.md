@@ -29,3 +29,7 @@ La licencia del mapa impreso CC BY-NC-SA no va en contra de la licencia de OSM:
 Más información sobre los límites de la licencia ODbL y el Share-Alike: http://wiki.osmfoundation.org/wiki/License#What_do_you_mean_by_Share-Alike.3F
 
 Si se quieren tomar los datos de rutas y paraderos que este proyecto ha recogido, dichos datos se liberaron y están disponibles en OpenStreetMap de manera que cualquier persona los pueda usar bajo las condiciones de la licencia ODbL.
+
+Algunos logos del mapa han sido tomados de fuentes libres como Wikipedia (commons.wikimedia.org - Twitter, globo, banderas, mapa Bogotá), PixaBay (commons.wikimedia.org - flecha) u OpenClipArt.org (openclipart.org - mail). Otras imágenes provienen de QGIS (Balón, terminal buses, aeropuerto, máscaras teatro, iglesias, cementerios, paraderos, monumentos, notaría, norte, universidad), o se han dibujado directamente los SVG (Poporo, Divino Niño, Bus rojo, Maloka, Corferias, Monserrate, Policía).
+
+El nombre y el logo BogoMap, con sus colores están en proceso de registro de marca en la Superintendencia de Industria y Comercio, expediente 15 226305.

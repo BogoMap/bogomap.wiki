@@ -1,0 +1,17 @@
+Estos son los datos que se han publicado y que están disponibles para la comunidad:
+
+* [GeoNames](http://www.geonames.org/recent-changes/user/angoca/) - Se publicaron los datos de los paraderos con sus ubicaciones en la zona neutra. De manera similar, este proyecto hace parte de las [fuentes de datos de GeoNames](http://www.geonames.org/data-sources.html).
+* OpenStreetMap - Los paraderos y rutas se han ido liberando en esta plataforma de datos libres.
+* [umap](http://umap.openstreetmap.co/es/map/bogomap-paraderos-sitp-y-transmilenio_370#13/4.6391/-74.0721) - Lista de paraderos en la zona neutra.
+* [ONA](https://ona.io/angoca/4970) - Proyecto de recolección de datos por medio de formularios Web offline.
+  * [Recolección de rutas SITP](https://iomwa.enketo.org/webform)
+  * [Recolección de paraderos SITP](https://8uiex.enketo.org/webform)
+
+
+* Encuestas de experiencia de uso.
+  * [Encuesta de usabilidad de BogoMap](https://es.surveymonkey.com/collect/?collector_id=72966687)
+  * [Encuesta de uso de BogoMap](https://es.surveymonkey.com/collect/?collector_id=72966719)
+
+* [Twitter](https://twitter.com/bogomap) - Cuenta de Twitter donde se trinan sobre los actualidad del proyecto
+* [Facebook](https://www.facebook.com/BogoMap) - Cuenta de Facebook donde se publican los hitos más importante del proyecto.
+* [Google Plus](https://plus.google.com/+Bogomap-gratis) y [Google Plus](https://plus.google.com/b/111534920819391801315/+Bogomap-gratis) - Son las páginas de Google plus donde se publican hitos importantes del proyecto.

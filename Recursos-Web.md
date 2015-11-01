@@ -2,6 +2,8 @@ Estos son los datos que se han publicado y que están disponibles para la comuni
 
 * [GeoNames](http://www.geonames.org/recent-changes/user/angoca/) - Se publicaron los datos de los paraderos con sus ubicaciones en la zona neutra. De manera similar, este proyecto hace parte de las [fuentes de datos de GeoNames](http://www.geonames.org/data-sources.html).
 * OpenStreetMap - Los paraderos y rutas se han ido liberando en esta plataforma de datos libres.
+* [Preset para JOSM](https://josm.openstreetmap.de/wiki/Presets/SITP-Transmilenio) - Preset que funciona como plantilla para llenar la información necesaria para los paraderos del SITP.
+  * Basado en la plantilla hecha en [HOT Visual Tag](​http://visualtags.hotosm.org/collection/498)
 * [umap](http://umap.openstreetmap.co/es/map/bogomap-paraderos-sitp-y-transmilenio_370#13/4.6391/-74.0721) - Lista de paraderos en la zona neutra.
 * [ONA](https://ona.io/angoca/4970) - Proyecto de recolección de datos por medio de formularios Web offline.
   * [Recolección de rutas SITP](https://iomwa.enketo.org/webform)

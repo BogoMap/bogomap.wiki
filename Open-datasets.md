@@ -1,0 +1,10 @@
+En esta sección se describen los datasets que han sido liberados como parte del proyecto BogoMap. Todos estos datos han sido recopilados por el grupo de BogoMap, abordando buses, siguiendo buses, recorriendo la ciudad en bus o en carro, o viendo pasar buses, y recopilando todo lo que se ve por medio de aplicaciones de celulares o en hojas de papel.
+
+# Paraderos
+
+Los datos que hemos recolectado para los paraderos son:
+
+* Ubicación por medio de GPS. La posición no "cercana" ya que no se tomó el criterio de tomar la posición en la tabla de rutas, en el cobertizo o en frente de la línea amarilla; sin embargo, la posición tomada es cercana a estos tres elementos. Además, cuando hay varios cobertizos con diferentes tablas de rutas, la posición se tomó arbitraria a los diferentes cobertizos.
+* Código de paradero. Como son los paraderos de la zona central, los tres últimos dígitos se eliminaron, ya que todos tiene 00 al final del código. Como se dijo anteriormente, el paradero hace referencia a la posición del conjunto de cobertizos, pero no a un cobertizo ni tabla de rutas puntual. Por este motivo, los códigos de paraderos no tienen la letra intermedia. De acuerdo a las dos razones anteriormente descritas, el código del paradero corresponde a los tres primeros dígitos del código que identifican de manera única los paraderos. Algunos no tienen código, ya que cuando se hizo el recorrido, tan solo había la línea amarilla y/o eventualmente la varilla que soporta las tablas de rutas, pero no había una identificación visible. Algunos paraderos son viejos, y no tenían código.
+* Nombre del paradero. Algunos paraderos no tienen nombre, ya que cuando se hizo el recorrido no había la tabla de rutas con el nombre del paradero. En algunos casos, el nombre del paradero corresponde al nombre viejo de la tabla de rutas, cuando no tenían códigos. Para los nombres, se usaron abreviaturas en algunos casos diferentes a las propuestas por la tabla de ruta, sin embargo siguen siendo claras para el usuario.
+* Elevación. Estos datos los tomaba el dispositivo con GPS, sin embargo en algunos casos no los tomó.

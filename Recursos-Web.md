@@ -1,5 +1,7 @@
 Estos son los datos que se han publicado y que están disponibles para la comunidad:
 
+* Archivos Shape de los [paraderos de la zona central del SITP](https://github.com/BogoMap/bogomap/tree/master/src/shp).
+* Imágenes de [lugares representativos de Bogotá](https://github.com/BogoMap/bogomap/tree/master/src/img).
 * [GeoNames](http://www.geonames.org/recent-changes/user/angoca/) - Se publicaron los datos de los paraderos con sus ubicaciones en la zona neutra. De manera similar, este proyecto hace parte de las [fuentes de datos de GeoNames](http://www.geonames.org/data-sources.html).
 * OpenStreetMap - Los paraderos y rutas se han ido liberando en esta plataforma de datos libres.
 * [Preset para JOSM](https://josm.openstreetmap.de/wiki/Presets/SITP-Transmilenio) - Preset que funciona como plantilla para llenar la información necesaria para los paraderos del SITP.

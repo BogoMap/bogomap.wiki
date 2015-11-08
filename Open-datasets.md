@@ -10,3 +10,5 @@ Los datos que hemos recolectado para los paraderos son:
 * Elevación. Estos datos los tomaba el dispositivo con GPS, sin embargo en algunos casos no los tomó.
 
 Los datos de paraderos han sido liberados en varias plataformas, y aquí se publican como archivos Shape en: https://github.com/BogoMap/bogomap/tree/master/src/shp
+
+Los archivos "fuente" que sirviendon para construir este dataset se encuentran publicados en OpenStreetMap como trazas GPS con las etiquetas SITP, BogoMap, paraderos: http://www.openstreetmap.org/traces/tag/SITP

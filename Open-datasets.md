@@ -12,3 +12,5 @@ Los datos que hemos recolectado para los paraderos son:
 Los datos de paraderos han sido liberados en varias plataformas, y aquí se publican como archivos Shape en: https://github.com/BogoMap/bogomap/tree/master/src/shp
 
 Los archivos "fuente" que sirviendon para construir este dataset se encuentran publicados en OpenStreetMap como trazas GPS con las etiquetas SITP, BogoMap, paraderos: http://www.openstreetmap.org/traces/tag/SITP
+
+Los datos fueron recogidos recorriendo la ciudad a pie, automóvil o en bus y cuando se estaba cerca de un paradero se tomaban los datos. Cabe aclarar que los datos son cercanos al paradero, pero no aseguran que sea exactamente la posición de la tabla de rutas, del cobertizo o de la línea amarilla. La posición de los paraderos es cercana a la posición real.

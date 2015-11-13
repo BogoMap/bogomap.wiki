@@ -14,9 +14,9 @@ Los datos de las rutas y paraderos se recolectaron como parte de este proyecto r
 
 Para poder usar los datos del sistema de transporte junto a una cartografía de OpenStreetMap es necesario que tengan la misma licencia. Los datos del sistema de transporte se pueden usar de acuerdo a las condiciones descritas por la licencia ODbL, en los enlaces previamente enunciados.
 
-# Presentación
+# Presentación (Contenido)
 
-La presentación de los datos en el mapa consiste en: Colores, disposición de líneas, símbolos, tipos de letras, tamaños de letras, convenciones, distribución de los elementos y demás elementos visuales. Todos estos elementos de presentación son propios a este proyecto y tienen una licencia Creative Commons Attribution + Noncommercial + ShareAlike (CC BY-NC-SA), la cuál es diferente a la licencia ODbL. **El mapa impreso no se puede reproducir con fines comerciales**.
+La presentación de los datos en el mapa consiste en: Colores, disposición de líneas, símbolos, tipos de letras, tamaños de letras, convenciones, distribución de los elementos y demás elementos visuales. Todos estos elementos de presentación son propios a este proyecto y tienen una licencia [Creative Commons Attribution + Noncommercial + ShareAlike (CC BY-NC-SA)](https://creativecommons.org/licenses/by-nc-sa/4.0/), la cuál es diferente a la licencia ODbL. **El mapa impreso no se puede reproducir con fines comerciales**.
 
 La licencia del mapa impreso CC BY-NC-SA no va en contra de la licencia de OSM:
 

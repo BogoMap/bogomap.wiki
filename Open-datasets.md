@@ -9,8 +9,10 @@ Los datos que hemos recolectado para los paraderos son:
 * Nombre del paradero. Algunos paraderos no tienen nombre, ya que cuando se hizo el recorrido no había la tabla de rutas con el nombre del paradero. En algunos casos, el nombre del paradero corresponde al nombre viejo de la tabla de rutas, cuando no tenían códigos. Para los nombres, se usaron abreviaturas en algunos casos diferentes a las propuestas por la tabla de ruta, sin embargo siguen siendo claras para el usuario.
 * Elevación. Estos datos los tomaba el dispositivo con GPS, sin embargo en algunos casos no los tomó.
 
-Los datos de paraderos han sido liberados en varias plataformas, y aquí se publican como archivos Shape en: https://github.com/BogoMap/bogomap/tree/master/src/shp
+Los datos de paraderos han sido liberados en varias plataformas (datahub.io, umap, GeoNames), y aquí se publican como archivos Shape en: https://github.com/BogoMap/bogomap/tree/master/src/shp y separados por coma (CVS): https://github.com/BogoMap/bogomap/blob/master/src/csv/paraderos.csv
 
 Los archivos "fuente" que sirviendon para construir este dataset se encuentran publicados en OpenStreetMap como trazas GPS con las etiquetas SITP, BogoMap, paraderos: http://www.openstreetmap.org/traces/tag/SITP
 
 Los datos fueron recogidos recorriendo la ciudad a pie, automóvil o en bus y cuando se estaba cerca de un paradero se tomaban los datos. Cabe aclarar que los datos son cercanos al paradero, pero no aseguran que sea exactamente la posición de la tabla de rutas, del cobertizo o de la línea amarilla. La posición de los paraderos es cercana a la posición real.
+
+El proceso de recolección de datos comenzó en febrero de 2015, y se ha venido mejorando el dataset a medida que los datos tienen más precisión y la infraestructura del sistema de transporte ha mejorado. La fecha en que se publicaron los dataset es la fecha del commit en GitHub.

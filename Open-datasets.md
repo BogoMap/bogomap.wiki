@@ -36,6 +36,10 @@ Los datos se mejorarán a medida que la comunidad retroalimente este proyecto, y
 
 Este dataset está en Español, ya que los nombres de los paraderos es en este idioma. La gran mayoría de nombres corresponde a nombres propios de elementos de la ciudad, por lo que no hay mucho a traducir, más allá del tipo de elemento al que hace referencia. Por ejemplo, para el inglés: Avenida - Avenue, Parque - Park, Colegio - School, Embajada - Embassy.
 
+## Calidad
+
+Los datos han sido recogidos con herramientas de captura de coordenadas GPS, como Open GPS Tracker, que va creando un conjunto de líneas de acuerdo al trayecto realizado, y un conjunto de puntos de objetos a lo largo del trayecto. La posición de los paraderos no es puntual a una parte del paradero (tabla de rutas, comienzo de la línea amarilla, cobertizo), sino que hace referencia a una distancia de menos de 10 metros con el punto real del paradero.
+
 ## Palabras clave
 
 transporte, bogota, sitp, bus, sistema, transmilenio, paradero, pasajeros, ciudad, parada
